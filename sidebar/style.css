@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  font-family: "Poppins";
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: #F0F0F0;
+  display: flex;
+  font-family: sans-serif;
+}
+
+#sidebar {
+  width: 200px;
+  background: #FFFFFF;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+  display: flex;
+  gap: 25px;
+  flex-direction: column;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+#main-content {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+.sidebar-header img {
+  width: 100px;
+}
+
+.fa-circle-plus {
+  transform: translateX(12px);
+}
+
+.sidebar-menu {
+  flex-grow: 1;
+}
+
+.main-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 10px 6px;
+  text-decoration: none;
+  color: #333;
+  border-radius: 10px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: #F0F0F0;
+}
+
+.nav-link.active {
+  font-weight: 600;
+  border: 1px solid #ebebeb;
+}
+
+.logo-gex {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.nav-link i {
+  width: 30px;
+  text-align: center;
+}
+
+.nav-link span {
+  margin-left: 10px;
+  flex-grow: 1;
+}
+
+.nav-indicator {
+  margin-left: 5px;
+  font-size: 0.8em;
+}
+
+.sidebar-footer {
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+}
+
+.help-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #555;
+  font-size: 0.9em;
+}
+
+.help-link .badge {
+  margin-left: auto;
+  background: #007bff;
+  color: white;
+  font-size: 0.8em;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.theme-switcher {
+  display: flex;
+  background-color: #e0e0e0;
+  margin-top: 15px;
+  border: 1px solid #ccc;
+  padding: 1px;
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.theme-button {
+  flex: 1;
+  padding: 8px;
+  background: transparent;
+  margin: 2px;
+  border-radius: 100px;
+  border: none;
+  cursor: pointer;
+}
+
+.theme-button.active {
+  background: #FFFFFF;
+  font-weight: 600;
+}
